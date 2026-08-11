@@ -1,3 +1,5 @@
+
+
 # Research Wiki
 
 This repository is an independent implementation inspired by Andrej Karpathy's `llm-wiki` gist.
@@ -110,8 +112,10 @@ python3 scripts/create_inbox.py "A new paper to read" --source-type paper --link
 5. Turn a structured inbox item into an archived source plus a first-pass page scaffold:
 
 ```bash
-python3 scripts/ingest_inbox.py "2026-04-06-a-new-paper-to-read.md" --year 2026
+python3 scripts/ingest_inbox.py "2026-04-06-a-new-paper-to-read.md" --year 2026 --dry-run
 ```
+
+(Use `--dry-run` to preview the operation without writing files.)
 
 6. Open Claude Code / Codex / Openclaw and ask it to ingest or update pages following [AGENTS.md](./AGENTS.md).
 7. Before answering a question or editing related pages, generate a context pack for the agent:
